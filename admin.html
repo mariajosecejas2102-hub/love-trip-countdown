@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>mj settings</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+</head>
+<link rel="icon" type="image/png" href="assets/images/cats2.png">
+
+<link rel="apple-touch-icon" href="assets/images/cats2.png">
+
+<meta name="theme-color" content="#FCFAF5">
+<body>
+
+    <main class="container admin-container"
+          id="admin-app" hidden>
+
+        <img src="assets/images/cats2.png"
+             alt="Our little cats"
+             class="admin-cats">
+
+        <h1>mj settings im so cool♡</h1>
+
+        <section class="admin-card">
+
+            <h2>notes for my pookie</h2>
+
+            <form id="note-form">
+
+                <textarea id="new-note"
+                          placeholder="Dear you..."
+                          rows="5"
+                          maxlength="5000"
+                          required></textarea>
+
+                <button type="submit"
+                        class="admin-button">
+                    send with love ♡
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="admin-card">
+
+            <h2>our next adventure</h2>
+
+            <form id="dates-form">
+
+                <label for="start-date">
+                    last time together
+                </label>
+
+                <input type="datetime-local"
+                       id="start-date"
+                       required>
+
+                <label for="target-date">
+                    Next time together
+                </label>
+
+                <input type="datetime-local"
+                       id="target-date"
+                       required>
+
+                <button type="submit"
+                        class="admin-button">
+                    save our dates ♡
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="admin-card">
+
+            <h2>Little notes sent</h2>
+
+            <div id="notes-list"></div>
+
+        </section>
+
+        <p id="admin-status" role="status"></p>
+
+        <a href="index.html" class="back-link">
+            back to our countdown ♡
+        </a>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>see you soon</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&amp;display=swap">
+    </head>
+<link rel="icon" type="image/png" href="assets/images/cats2.png"
+      alt="this is us"
+     class="cats"
+     id="countdown-cats">
+      >
+
+<link rel="apple-touch-icon" href="assets/images/cats2.png">
+
+<meta name="theme-color" content="#FCFAF5">
+    <body>
+        <main class="container" id="app" hidden>
+
+            <p class="subtitle">a silly countdown ♡</p>
+
+          <img src="assets/images/cats2.png"
+     alt="Our little cats"
+     class="cats"
+     id="countdown-cats">
+
+           <h1 id="countdown-title">until our next love trip :p</h1>
+           
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <p>days</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <p>hours</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <p>minutes</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <p>seconds</p>
+                </div>
+
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <p class="message" id="message">
+                a little closer every day ♡
+            </p>
+<section id="note-section" hidden>
+
+    <p class="note-title">you have new mail!</p>
+
+    <button id="envelope" aria-label="open love note"
+            aria-expanded="false">
+        <span class="envelope-heart">♥</span>
+    </button>
+
+    <p class="note-hint">click to open ♡</p>
+
+  <div id="love-note" hidden>
+    <p id="note-message"></p>
+    <p>with love, always ♡</p>
+</div>
+
+</section>
+         <p id="app-error" role="alert"></p>
+ <section id="archive-section" hidden>
+
+    <button id="archive-button" aria-expanded="false">
+        ♡ past notes
+    </button>
+
+    <div id="archive-list" hidden></div>
+
+</section>
+<a href="admin.html"
+   id="admin-link"
+   class="admin-link"
+   hidden>
+    admin mode
+</a>
+<button id="logout-button">
+    log out
+</button>
+        </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
